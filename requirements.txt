@@ -1,0 +1,5 @@
+board
+neopixel
+smbus2
+bme280
+requests
